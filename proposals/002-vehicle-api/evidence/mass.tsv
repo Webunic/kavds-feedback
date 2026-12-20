@@ -1,0 +1,13 @@
+scenario	full_backend	stock_cargo_delta_kg	api_source_a_load_kg	api_source_b_load_kg	pz_mass_kg	bullet_mB_kg	fz0_n	fz1_n	fz2_n	fz3_n	fz_sum_n	frames
+reference	native	0	-	-	1038.0	1038.0	3952.0	3952.0	3797.0	3797.0	15498.0	15
+stock_cargo	native	27	-	-	1065.0	1065.0	3952.0	3952.0	3797.0	3797.0	15498.0	15
+api_load_only	native	0	27	-	1038.0	1038.0	4020.0	4020.0	3862.0	3862.0	15764.0	15
+stock_cargo_and_api_load	native	27	27	-	1065.0	1065.0	4020.0	4020.0	3862.0	3862.0	15764.0	15
+api_load_two_sources	native	0	13	14	1038.0	1038.0	4020.0	4020.0	3862.0	3862.0	15764.0	15
+api_load_250	native	0	250	-	1038.0	1038.0	4578.0	4578.0	4398.0	4398.0	17952.0	15
+reference	java	0	-	-	1038.0	1038.0	3952.0	3952.0	3797.0	3797.0	15498.0	15
+stock_cargo	java	27	-	-	1065.0	1065.0	3952.0	3952.0	3797.0	3797.0	15498.0	15
+api_load_only	java	0	27	-	1038.0	1038.0	4020.0	4020.0	3862.0	3862.0	15764.0	15
+stock_cargo_and_api_load	java	27	27	-	1065.0	1065.0	4020.0	4020.0	3862.0	3862.0	15764.0	15
+api_load_two_sources	java	0	13	14	1038.0	1038.0	4020.0	4020.0	3862.0	3862.0	15764.0	15
+api_load_250	java	0	250	-	1038.0	1038.0	4578.0	4578.0	4398.0	4398.0	17952.0	15

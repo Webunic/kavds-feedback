@@ -1,0 +1,10 @@
+scenario	full_backend	source_a_fields	source_b_fields	throttle_ms	pz_kmh_at_release	rpm_at_release	gear_at_release
+clutch_quarter	native	{clutch=0.25,gearbox=auto}	-	2300	5.9582	5353.8815	1
+clutch_zero	native	{clutch=0,gearbox=auto}	-	2300	0	5242.2716	1
+clutch_zero	java	{clutch=0,gearbox=auto}	-	2300	0	5341.9276	1
+open_driveline	native	{driveline=0,gearbox=auto}	-	2300	0	5353.1356	1
+open_driveline	java	{driveline=0,gearbox=auto}	-	2300	0	5341.9276	1
+zero_engine_torque_and_open_driveline	native	{driveline=0,gearbox=auto,power=0}	-	2300	0	669.0552	1
+zero_engine_torque_and_open_driveline	java	{driveline=0,gearbox=auto,power=0}	-	2300	0	669.5247	1
+reference	native	{gearbox=auto}	-	2300	19.0087	4865.8008	1
+power_above_one	native	{gearbox=auto,power=1.4}	-	2300	18.4039	4816.4772	2

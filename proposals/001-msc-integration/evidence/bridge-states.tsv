@@ -1,0 +1,6 @@
+scenario	clutch_condition_0_to_100	spark_plug_condition_0_to_100	pz_engine_running	power	clutch	driveline	gearbox
+healthy_manual	100.0	100.0	true	1.0	1.0	-	h
+clutch_condition_35	35.0	100.0	true	0.98	0.54	-	h
+open_driveline_only	0	100.0	true	1.0	-	0	h
+open_driveline_and_ignition_failure	0	0	false	1.0	-	0	h
+repaired_engine_off	100.0	100.0	false	1.0	1.0	-	h
