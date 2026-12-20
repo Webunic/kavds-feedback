@@ -1,0 +1,22 @@
+JFR jdk.MethodTrace | client | 2026-12-20 UTC
+Выбранные методы. Цепочки вызовов сокращены.
+
+UTC          | Метод | Вызывающий путь
+15:39:05.875 | VehicleEngine.doStarting() | VehicleUpdatePacket.parse → VehicleEngine.parse
+15:39:05.879 | VehicleEngine.doRunning() | VehicleUpdatePacket.parse → VehicleEngine.parse
+
+Cossette, после столкновения
+15:41:21.566 | BaseVehicle.shutOff() | CarController.update → callback KAVDS
+15:41:21.566 | VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason) | callback KAVDS → BaseVehicle.shutOff
+15:41:41.786 | VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason) | VehicleUpdatePacket.parse → VehicleEngine.parse
+15:41:43.884 | VehicleEngine.doIdle() | VehicleUpdatePacket.parse → VehicleEngine.parse
+15:41:50.287 | VehicleEngine.doStarting() | VehicleUpdatePacket.parse → VehicleEngine.parse
+15:41:51.980 | VehicleEngine.doRunning() | VehicleUpdatePacket.parse → VehicleEngine.parse
+
+Cossette, без столкновения
+15:43:39.756 | BaseVehicle.shutOff() | CarController.update → callback KAVDS
+15:43:39.756 | VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason) | callback KAVDS → BaseVehicle.shutOff
+15:44:09.380 | VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason) | VehicleUpdatePacket.parse → VehicleEngine.parse
+15:44:11.483 | VehicleEngine.doIdle() | VehicleUpdatePacket.parse → VehicleEngine.parse
+15:44:14.677 | VehicleEngine.doStarting() | VehicleUpdatePacket.parse → VehicleEngine.parse
+15:44:16.280 | VehicleEngine.doRunning() | VehicleUpdatePacket.parse → VehicleEngine.parse

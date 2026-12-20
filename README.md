@@ -10,7 +10,7 @@
 
 | Материал | Проверенная среда | Результат |
 | --- | --- | --- |
-| [001. После остановки двигателя на dedicated блокируется повторный пуск](reports/001-dedicated-engine-stall/README.md) | KAVDS 0.7.0 native Full, PZ 42.23.0, без MSC | Подтверждено на Cossette и такси. Приложены парные записи клиента и сервера. |
+| [001. После остановки двигателя на dedicated блокируется повторный пуск](reports/001-dedicated-engine-stall/README.md) | KAVDS 0.7.0 и Initial Z 0.7.2 из Workshop с companion 0.7.0, native Full, PZ 42.23.0, без MSC | Подтверждено в 0.7.0 на Cossette и такси. [Сохраняется в 0.7.2](reports/001-dedicated-engine-stall/README.md#проверка-initial-z-072) на Cossette с ударом и без него. |
 
 ## Навигация
 

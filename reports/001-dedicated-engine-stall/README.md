@@ -4,7 +4,7 @@
 
 Дефект воспроизведён **без MSC** на двух штатных автомобилях. Cossette заглохла при сбросе газа на четвёртой передаче без столкновения. Такси заглохло после удара о стоявший штатный пикап. В обоих случаях штатное выключение через dedicated вернуло возможность пуска в той же сессии.
 
-[Индекс доказательств](evidence/README.md)
+[Индекс доказательств](evidence/README.md) · [Проверка Initial Z 0.7.2](#проверка-initial-z-072)
 
 ## Окружение
 
@@ -54,3 +54,29 @@ JFR в обоих эпизодах показала, что клиентский
 ## Открытый вопрос о конфигурации dedicated
 
 Какую конфигурацию dedicated вы рекомендуете для KAVDS 0.7.0? Требуется ли загружать серверный JAR KAVDS через ZombieBuddy? В этом заезде игровой сервер загрузил Lua и ресурсы, а Java-компонент KAVDS был разрешён только на клиенте.
+
+## Проверка Initial Z 0.7.2
+
+**Дефект сохраняется в Workshop-версии 0.7.2 с официальными `KAVDS.exe` и `kavds.dll` 0.7.0.** Контроль проведён 20 декабря 2026 года на Windows dedicated без MSC. В обоих эпизодах проверяли штатную Cossette (`Base.SportsCar`) с исправным двигателем. Машиной управляли с клавиатуры в режиме native Full.
+
+| Компонент | Проверенная версия |
+| --- | --- |
+| Initial Z | Steam Workshop 0.7.2, ID `3851900291`, манифест `1821679446564777900` |
+| `KAVDS.exe` и `kavds.dll` | Официальный GitHub-релиз `v0.7.0`, native Full на клиенте |
+| Project Zomboid, клиент и dedicated | 42.23.0, билд `bda9fe80f6` |
+| ZombieBuddy | 2.3.4 |
+| Project Viewpoint | 0.1.7.2 |
+
+Журнал клиента подтвердил, что автомобилем управляет `kavds.dll`. [Initial Z в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3851900291) · [Релиз KAVDS 0.7.0](https://github.com/Jurassic228/KAVDS-releases/releases/tag/v0.7.0) · [Выдержка журнала Initial Z](evidence/initial-z-0.7.2/kavds-log.txt)
+
+На траве Cossette заглохла после сброса газа на четвёртой передаче при 8,0 км/ч по PZ и примерно 2555 об/мин в момент отпускания клавиши. В журнале за этот манёвр зарегистрирована остановка `engine STALLED` без удара. В заезде на асфальте остановка произошла через 182 мс после зарегистрированного удара на 21 км/ч. [Клавиатурный ввод](evidence/initial-z-0.7.2/driver-inputs.tsv) · [Журнал обоих эпизодов](evidence/initial-z-0.7.2/kavds-log.txt)
+
+| Наблюдение | Cossette, без столкновения | Cossette, после столкновения |
+| --- | --- | --- |
+| Клиентский вызов `BaseVehicle.shutOff()`, UTC | 15:43:39.756 | 15:41:21.566 |
+| Состояния после остановки, обе стороны при 0 об/мин | Клиент `ShuttingDown`, dedicated `Running` | Клиент `ShuttingDown`, dedicated `Running` |
+| `tryStartEngine(boolean)` на dedicated при штатном повторном пуске, UTC | 15:44:00.269 | 15:41:32.367 |
+| Исход повторного пуска | Dedicated остался в `Running`, перехода в `Starting` не было | Dedicated остался в `Running`, перехода в `Starting` не было |
+| После штатного выключения через dedicated и нового пуска | `Idle`, затем `Running` и 675 об/мин на обеих сторонах | `Idle`, затем `Running` и 675 об/мин на обеих сторонах |
+
+В обеих пробах клиентский вызов `shutOff()` пришёл из KAVDS в `CarController.update()`. Повторный штатный запрос достиг dedicated через `NetTimedActionPacket`. При контрольном выключении сервер перевёл двигатель в `ShuttingDown` и `Idle`, а клиент получил переходы через `VehicleUpdatePacket`. Обычный пуск затем сработал в той же сессии. [Выдержка трассы клиента](evidence/initial-z-0.7.2/client-jfr.txt) · [Выдержка трассы dedicated](evidence/initial-z-0.7.2/dedicated-jfr.txt) · [Парные состояния и обороты](evidence/initial-z-0.7.2/engine-states.tsv) · [Индекс доказательств](evidence/initial-z-0.7.2/README.md)

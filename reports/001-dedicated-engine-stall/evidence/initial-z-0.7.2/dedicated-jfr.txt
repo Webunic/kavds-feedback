@@ -1,0 +1,30 @@
+JFR jdk.MethodTrace | dedicated | 2026-12-20 UTC
+Выбранные методы. Цепочки вызовов сокращены.
+
+UTC          | Метод | Вызывающий путь
+15:39:03.321 | NetTimedActionPacket.processServer(PacketTypes$PacketType, UdpConnection) | входящий сетевой пакет
+15:39:03.365 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+15:39:03.365 | VehicleEngine.doStarting() | BaseVehicle.tryStartEngine
+15:39:05.062 | VehicleEngine.doRunning() | VehicleEngine.update на dedicated
+
+Cossette, после столкновения
+15:41:32.367 | NetTimedActionPacket.processServer(PacketTypes$PacketType, UdpConnection) | входящий сетевой пакет
+15:41:32.367 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+15:41:41.667 | BaseVehicle.shutOff() | NetTimedAction.perform → штатное Lua-действие
+15:41:41.667 | VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason) | BaseVehicle.shutOff
+15:41:43.764 | VehicleEngine.doIdle() | VehicleEngine.update на dedicated
+15:41:50.166 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+15:41:50.166 | VehicleEngine.doStarting() | BaseVehicle.tryStartEngine
+15:41:51.866 | VehicleEngine.doRunning() | VehicleEngine.update на dedicated
+Интервал 15:41:21.566–15:41:41.667 UTC до контрольного выключения. Трасса не зарегистрировала серверных переходов в ShuttingDown, Idle или Starting.
+
+Cossette, без столкновения
+15:44:00.216 | NetTimedActionPacket.processServer(PacketTypes$PacketType, UdpConnection) | входящий сетевой пакет
+15:44:00.269 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+15:44:09.270 | BaseVehicle.shutOff() | NetTimedAction.perform → штатное Lua-действие
+15:44:09.270 | VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason) | BaseVehicle.shutOff
+15:44:11.367 | VehicleEngine.doIdle() | VehicleEngine.update на dedicated
+15:44:14.571 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+15:44:14.571 | VehicleEngine.doStarting() | BaseVehicle.tryStartEngine
+15:44:16.170 | VehicleEngine.doRunning() | VehicleEngine.update на dedicated
+Интервал 15:43:39.756–15:44:09.270 UTC до контрольного выключения. Трасса не зарегистрировала серверных переходов в ShuttingDown, Idle или Starting.
