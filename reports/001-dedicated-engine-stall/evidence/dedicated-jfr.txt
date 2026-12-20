@@ -1,0 +1,27 @@
+JFR jdk.MethodTrace | dedicated | 2026-12-20 UTC
+Выбранные методы. Цепочки вызовов сокращены.
+
+UTC          | Метод | Вызывающий путь
+14:10:30.590 | NetTimedActionPacket.processServer(PacketTypes$PacketType, UdpConnection) | входящий сетевой пакет
+14:10:30.637 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+14:10:30.637 | VehicleEngine.doStarting() | BaseVehicle.tryStartEngine
+14:10:32.332 | VehicleEngine.doRunning() | VehicleEngine.update на dedicated
+14:21:52.429 | NetTimedActionPacket.processServer(PacketTypes$PacketType, UdpConnection) | входящий сетевой пакет
+14:21:52.440 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+14:21:55.469 | NetTimedActionPacket.processServer(PacketTypes$PacketType, UdpConnection) | входящий сетевой пакет
+14:21:55.542 | BaseVehicle.shutOff() | NetTimedAction.perform → штатное Lua-действие
+14:21:57.641 | VehicleEngine.doIdle() | VehicleEngine.update на dedicated
+14:22:09.842 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+14:22:11.441 | VehicleEngine.doRunning() | VehicleEngine.update на dedicated
+14:23:20.743 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+14:24:08.943 | NetTimedActionPacket.processServer(PacketTypes$PacketType, UdpConnection) | входящий сетевой пакет
+14:24:08.944 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+14:24:11.990 | NetTimedActionPacket.processServer(PacketTypes$PacketType, UdpConnection) | входящий сетевой пакет
+14:24:12.046 | BaseVehicle.shutOff() | NetTimedAction.perform → штатное Lua-действие
+14:24:14.147 | VehicleEngine.doIdle() | VehicleEngine.update на dedicated
+14:24:14.546 | BaseVehicle.tryStartEngine(boolean) | NetTimedAction.perform → штатное Lua-действие
+14:24:16.245 | VehicleEngine.doRunning() | VehicleEngine.update на dedicated
+
+Проверка вызовов shutOff, doShuttingDown, doStalling, doIdle и doStarting
+Cossette [14:21:16.178, 14:21:55.542) — в указанный интервал трасса dedicated не зафиксировала эти вызовы.
+Такси [14:23:40.068, 14:24:12.046) — в указанный интервал трасса dedicated не зафиксировала эти вызовы.

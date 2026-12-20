@@ -1,0 +1,26 @@
+# KAVDS Feedback
+
+Независимый репозиторий технической обратной связи для автора KAVDS. Здесь собраны воспроизводимые дефекты, предложения по развитию, результаты исследований, проверки совместимости и самостоятельно разработанные диагностические инструменты. Основной язык материалов — русский.
+
+*Independent technical feedback for the developer of KAVDS, a vehicle dynamics mod for Project Zomboid. The repository collects reproducible reports, proposals, research, compatibility notes, and original diagnostic tools.*
+
+[Официальные релизы KAVDS](https://github.com/Jurassic228/KAVDS-releases/releases)
+
+## Материалы
+
+| Материал | Проверенная среда | Результат |
+| --- | --- | --- |
+| [001. После остановки двигателя на dedicated блокируется повторный пуск](reports/001-dedicated-engine-stall/README.md) | KAVDS 0.7.0 native Full, PZ 42.23.0, без MSC | Подтверждено на Cossette и такси. Приложены парные записи клиента и сервера. |
+
+## Навигация
+
+| Каталог | Содержание |
+| --- | --- |
+| [reports](reports/) | Воспроизводимые дефекты с шагами проверки и доказательствами. |
+| [proposals](proposals/) | Предложения по развитию с обоснованием и критериями приёмки. |
+| [research](research/) | Технические исследования с методикой и границами применимости. |
+| [compatibility](compatibility/) | Проверки сочетаний версий PZ, KAVDS и сторонних модов. |
+| [tools](tools/) | Оригинальные диагностические инструменты и эталонные примеры. |
+| [templates](templates/) | Шаблоны [баг-репорта](templates/BUG_REPORT.md) и [технического предложения](templates/PROPOSAL.md). |
+
+[Лицензии и область их действия](LICENSING.md)

@@ -1,0 +1,19 @@
+Журнал KAVDS 0.7.0. Выдержки двух эпизодов без MSC.
+f — кадр. st — счётчик времени журнала в мс. Телеметрия шин опущена.
+
+LOG  : General      f:19505 st:97,756,917> [KAVDS] the car is driven by kavds.dll, version 1
+LOG  : General      f:27957 st:97,783,858> [KAVDS] full awake v=0.0kmh(game 0.0) rpm=675 gear=0 eng=on/pzOn thr=0.05 clu=0.00 brk=0.00 hb=0.00
+
+LOG  : General      f:147599 st:98,423,163> [KAVDS] full awake v=9.4kmh(game 4.7) rpm=3197 gear=4 eng=on/pzOn thr=1.00 clu=0.00 brk=0.00 hb=0.00
+LOG  : General      f:147994 st:98,426,176> [KAVDS] full awake v=16.2kmh(game 8.1) rpm=1836 gear=4 eng=on/pzOn thr=1.00 clu=0.00 brk=0.00 hb=0.00
+LOG  : General      f:148125 st:98,427,143> [KAVDS] engine STALLED
+LOG  : General      f:148126 st:98,427,175> [KAVDS] the player sits in Base.SportsCar seat 0 (driver), controller true, engine off
+LOG  : General      f:156007 st:98,482,522> [KAVDS] the player sits in Base.SportsCar seat 0 (driver), controller true, engine on
+
+LOG  : General      f:168069 st:98,553,524> [KAVDS] the player sits in Base.CarTaxi seat 0 (driver), controller true, engine on
+LOG  : General      f:171119 st:98,569,524> [KAVDS] full awake v=52.1kmh(game 26.1) rpm=1243 gear=4 eng=on/pzOn thr=1.00 clu=0.00 brk=0.00 hb=0.00
+LOG  : General      f:171303 st:98,570,528> [KAVDS] full awake v=51.9kmh(game 25.9) rpm=1226 gear=4 eng=on/pzOn thr=0.00 clu=0.00 brk=0.00 hb=0.00
+LOG  : General      f:171386 st:98,570,970> [KAVDS] hit something: 419 m/s2 at 21 km/h
+LOG  : General      f:171397 st:98,571,033> [KAVDS] engine STALLED
+LOG  : General      f:171398 st:98,571,088> [KAVDS] the player sits in Base.CarTaxi seat 0 (driver), controller true, engine off
+LOG  : General      f:178309 st:98,607,323> [KAVDS] the player sits in Base.CarTaxi seat 0 (driver), controller true, engine on
