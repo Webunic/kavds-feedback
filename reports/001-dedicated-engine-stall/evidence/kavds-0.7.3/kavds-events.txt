@@ -1,0 +1,12 @@
+LOG  : General      f:1639 st:131,511,338> [KAVDS] hit something: 315 m/s2 at 26 km/h
+LOG  : General      f:1649 st:131,511,508> [KAVDS] engine STALLED
+LOG  : General      f:2565 st:131,527,005> [KAVDS] engine started
+LOG  : General      f:6191 st:131,587,540> [KAVDS] full awake v=0.6kmh(game 0.3) rpm=2008 gear=5 eng=on/pzOn thr=0.76 clu=0.00 brk=0.00 hb=0.00 | slip F=0.00/0.00 R=0.00/0.00 drift=0.0 r=0.00 | holes=0 rails=0 sleepers=0 kLin=1.00(0) kYaw=1.00(0) mB=1041 F=(62,-74) Ty=-67 res=0.01/-0.00 | ffb=-0.11Nm avg=0.02 | surf=Grass:blends_natural_01_39,Grass:blends_natural_01_37,Grass:blends_natural_01_39,Grass:blends_natural_01_55 mu=0.78,0.78,0.78,0.78
+LOG  : General      f:6207 st:131,587,807> [KAVDS] engine STALLED
+LOG  : General      f:6251 st:131,588,556> [KAVDS] full awake v=1.0kmh(game 0.5) rpm=0 gear=5 eng=off/pzOff thr=0.00 clu=0.00 brk=0.00 hb=0.00 | slip F=0.00/0.00 R=0.00/0.00 drift=0.0 r=-0.00 | holes=0 rails=0 sleepers=0 kLin=1.00(0) kYaw=1.00(0) mB=1041 F=(119,-70) Ty=0 res=0.00/-0.00 | ffb=0.00Nm avg=0.00 | surf=Grass:blends_natural_01_39,Grass:blends_natural_01_37,Grass:blends_natural_01_39,Grass:blends_natural_01_55 mu=0.78,0.78,0.78,0.78
+LOG  : General      f:7214 st:131,604,905> [KAVDS] engine started
+LOG  : General      f:8245 st:131,622,290> [KAVDS] engine STALLED
+LOG  : General      f:8278 st:131,622,958> [KAVDS] full awake v=1.1kmh(game 0.5) rpm=0 gear=5 eng=off/pzOff thr=0.00 clu=0.00 brk=0.00 hb=0.00 | slip F=0.00/0.00 R=0.00/0.00 drift=0.0 r=-0.00 | holes=0 rails=0 sleepers=0 kLin=1.00(0) kYaw=1.00(0) mB=1041 F=(131,-76) Ty=0 res=-0.00/-0.00 | ffb=0.00Nm avg=0.00 | surf=Grass:blends_natural_01_39,Grass:blends_natural_01_39,Grass:blends_natural_01_39,Grass:blends_natural_01_55 mu=0.78,0.78,0.78,0.78
+LOG  : General      f:9626 st:131,646,088> [KAVDS] engine started
+LOG  : General      f:10453 st:131,660,023> [KAVDS] engine switched off with the button
+LOG  : General      f:10830 st:131,666,521> [KAVDS] engine started

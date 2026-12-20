@@ -1,0 +1,8 @@
+PZ client and dedicated	42.23.0 bda9fe80f6
+projectzomboid.jar	88987df1947615122ef2e565f16ea61ad8c090e32107efed7511416ca45e436f
+Initial Z	0.7.3, Steam Workshop item 3851900291, manifest 4548928764145374038
+KAVDS.jar	8c74504c8f096f92cd80ce3c36e3ebdce7fc74d7b850270eb90ce890e31228b3
+KAVDS.exe	0db811f418973cc60dfaaf4ac552ad501ec52a691a561871dcda70733b0400c1
+kavds.dll	6fce733333469c4cf2a05b640980aba48fcdf93e5effe4c8511f4dde5e661264
+KAVDS-0.7.3.zip	96ffe62203eb3dcfee2b87d227a6277a1d4a46f5584eb3c4f5e73d8f725acc73
+ZombieBuddy	2.3.4

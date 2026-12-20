@@ -10,7 +10,7 @@
 
 | Материал | Проверенная среда | Результат |
 | --- | --- | --- |
-| [Дефект 001. После остановки двигателя на dedicated блокируется повторный пуск](reports/001-dedicated-engine-stall/README.md) | KAVDS 0.7.0 и Initial Z 0.7.2 из Workshop с companion 0.7.0, native Full, PZ 42.23.0, без MSC | Подтверждено в 0.7.0 на Cossette и такси. [Сохраняется в 0.7.2](reports/001-dedicated-engine-stall/README.md#проверка-initial-z-072) на Cossette с ударом и без него. |
+| [Дефект 001. После остановки двигателя на dedicated блокируется повторный пуск](reports/001-dedicated-engine-stall/README.md) | KAVDS 0.7.3 native Full, Windows dedicated PZ 42.23.0, клиент и сервер на одном хосте, loopback, NoSteam, без MSC и Viewpoint | **Исправление подтверждено в KAVDS 0.7.3 на проверенной конфигурации dedicated.** [Проверка 0.7.3](reports/001-dedicated-engine-stall/README.md#проверка-kavds-073) · [Дефект в 0.7.0](reports/001-dedicated-engine-stall/README.md#проверка-kavds-070) · [Дефект в 0.7.2](reports/001-dedicated-engine-stall/README.md#проверка-initial-z-072) |
 | [Предложение 001. Развитие официальной интеграции Maskarad’s Summer Car](proposals/001-msc-integration/README.md) | Lua-проверки KAVDS 0.7.0 и одиночные замеры Initial Z 0.7.2, PZ 42.23.0 | Подтверждена передача основных состояний MSC. Обсуждаются раздельные отказы, замена двигателя и обновление параметров. |
 | [Предложение 002. Развитие универсального Vehicle API](proposals/002-vehicle-api/README.md) | Initial Z 0.7.2 с companion 0.7.0, native Full и Java Full, PZ 42.23.0 | Подтверждены основные эффекты API. Обсуждаются учёт штатного груза, правила работы нескольких источников и совместимость автомобильных деталей. |
 

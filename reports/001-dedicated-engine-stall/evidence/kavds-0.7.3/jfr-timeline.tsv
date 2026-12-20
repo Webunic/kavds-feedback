@@ -1,0 +1,46 @@
+scenario	utc	side	method	trace_path
+collision	2026-12-20T23:32:39.961Z	dedicated	BaseVehicle.shutOff()	NetTimedAction.perform
+collision	2026-12-20T23:32:39.961Z	dedicated	VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason)	dedicated engine state
+collision	2026-12-20T23:32:39.982Z	client	VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason)	VehicleUpdatePacket.parse
+collision	2026-12-20T23:32:41.974Z	dedicated	VehicleEngine.doIdle()	dedicated engine state
+collision	2026-12-20T23:32:42.098Z	client	VehicleEngine.doIdle()	VehicleUpdatePacket.parse
+collision	2026-12-20T23:32:53.494Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+collision	2026-12-20T23:32:53.494Z	dedicated	VehicleEngine.doStarting()	dedicated engine state
+collision	2026-12-20T23:32:53.598Z	client	VehicleEngine.doStarting()	VehicleUpdatePacket.parse
+collision	2026-12-20T23:32:55.175Z	dedicated	VehicleEngine.doRunning()	dedicated engine state
+collision	2026-12-20T23:32:55.298Z	client	VehicleEngine.doRunning()	VehicleUpdatePacket.parse
+no-collision	2026-12-20T23:33:56.176Z	dedicated	BaseVehicle.shutOff()	NetTimedAction.perform
+no-collision	2026-12-20T23:33:56.176Z	dedicated	VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason)	dedicated engine state
+no-collision	2026-12-20T23:33:56.298Z	client	VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason)	VehicleUpdatePacket.parse
+no-collision	2026-12-20T23:33:58.278Z	dedicated	VehicleEngine.doIdle()	dedicated engine state
+no-collision	2026-12-20T23:33:58.398Z	client	VehicleEngine.doIdle()	VehicleUpdatePacket.parse
+no-collision	2026-12-20T23:34:11.463Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+no-collision	2026-12-20T23:34:11.463Z	dedicated	VehicleEngine.doStarting()	dedicated engine state
+no-collision	2026-12-20T23:34:11.515Z	client	VehicleEngine.doStarting()	VehicleUpdatePacket.parse
+no-collision	2026-12-20T23:34:13.069Z	dedicated	VehicleEngine.doRunning()	dedicated engine state
+no-collision	2026-12-20T23:34:13.198Z	client	VehicleEngine.doRunning()	VehicleUpdatePacket.parse
+repeated-start	2026-12-20T23:34:30.693Z	dedicated	BaseVehicle.shutOff()	NetTimedAction.perform
+repeated-start	2026-12-20T23:34:30.693Z	dedicated	VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason)	dedicated engine state
+repeated-start	2026-12-20T23:34:30.798Z	client	VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason)	VehicleUpdatePacket.parse
+repeated-start	2026-12-20T23:34:31.168Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+repeated-start	2026-12-20T23:34:31.481Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+repeated-start	2026-12-20T23:34:31.868Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+repeated-start	2026-12-20T23:34:32.172Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+repeated-start	2026-12-20T23:34:32.479Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+repeated-start	2026-12-20T23:34:32.768Z	dedicated	VehicleEngine.doIdle()	dedicated engine state
+repeated-start	2026-12-20T23:34:32.898Z	client	VehicleEngine.doIdle()	VehicleUpdatePacket.parse
+repeated-start	2026-12-20T23:34:52.708Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+repeated-start	2026-12-20T23:34:52.708Z	dedicated	VehicleEngine.doStarting()	dedicated engine state
+repeated-start	2026-12-20T23:34:52.798Z	client	VehicleEngine.doStarting()	VehicleUpdatePacket.parse
+repeated-start	2026-12-20T23:34:54.281Z	dedicated	VehicleEngine.doRunning()	dedicated engine state
+repeated-start	2026-12-20T23:34:54.381Z	client	VehicleEngine.doRunning()	VehicleUpdatePacket.parse
+kavds-button	2026-12-20T23:35:08.370Z	dedicated	BaseVehicle.shutOff()	NetTimedAction.perform
+kavds-button	2026-12-20T23:35:08.370Z	dedicated	VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason)	dedicated engine state
+kavds-button	2026-12-20T23:35:08.481Z	client	VehicleEngine.doShuttingDown(VehicleEngineStateChangeReason)	VehicleUpdatePacket.parse
+kavds-button	2026-12-20T23:35:10.375Z	dedicated	VehicleEngine.doIdle()	dedicated engine state
+kavds-button	2026-12-20T23:35:10.515Z	client	VehicleEngine.doIdle()	VehicleUpdatePacket.parse
+kavds-button	2026-12-20T23:35:13.033Z	dedicated	BaseVehicle.tryStartEngine(boolean)	NetTimedAction.perform
+kavds-button	2026-12-20T23:35:13.033Z	dedicated	VehicleEngine.doStarting()	dedicated engine state
+kavds-button	2026-12-20T23:35:13.098Z	client	VehicleEngine.doStarting()	VehicleUpdatePacket.parse
+kavds-button	2026-12-20T23:35:14.674Z	dedicated	VehicleEngine.doRunning()	dedicated engine state
+kavds-button	2026-12-20T23:35:14.815Z	client	VehicleEngine.doRunning()	VehicleUpdatePacket.parse
