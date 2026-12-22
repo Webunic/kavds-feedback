@@ -1,0 +1,10 @@
+case	gear_before	gear_after	initial_kmh	final_kmh	final_rpm
+auto_h	0	0	-0.194	-0.136	5283
+auto_h_reverse_insert	0	0	-0.001	-0.0	5283
+clutch_pair	1	1	-0.064	4.725	5304
+clutch_single	1	1	-0.024	4.703	5304
+h_auto	1	1	-0.0	8.83	3969
+open	1	1	-0.2	-0.143	5320
+power_pair	1	1	-0.001	1.402	2603
+power_single	1	1	-0.501	1.026	2574
+f7-corrected	1	1	-0.0	8.83	3969

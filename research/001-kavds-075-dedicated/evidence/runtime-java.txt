@@ -1,0 +1,9 @@
+pid=43484 kavds.dll modules=0
+native_engine = 0        # 1 = kavds.dll drives the car; 0 = the older Java code
+LOG  : General      f:0 st:0> [KAVDS] KAVDS.exe is on the line (first input packet, 202 bytes)
+LOG  : General      f:2 st:45,083,257> [KAVDS] FULL physics attached: Base.SportsCar offroad=0.91 mass=1580 L=2.10 track=1.18/1.22 r=0.325 front=0.51 peakNm=405 ef=5700 box=1.42x3.74 (raw L=2.10 tf=1.18 tr=1.22 r=0.273 com=( 0.000E+0  4.501E-1  0.000E+0) f=0.49) +cars.ini SportsCar
+LOG  : Lua          f:1729 st:45,112,869> [Bench075Restart] after-java before=nil republished=0.61 sql=1
+LOG  : Lua          f:7659 st:45,212,090> [Bench075Switch] before-b x=10591.984375 y=11439.9990234375 bY=11442.046875
+LOG  : General      f:7761 st:45,213,788> [KAVDS] FULL physics attached: Base.CarTaxi offroad=1.39 mass=1760 L=2.66 track=1.32/1.32 r=0.345 front=0.55 peakNm=292 ef=4000 box=1.64x4.72 (raw L=2.66 tf=1.32 tr=1.32 r=0.273 com=( 0.000E+0  5.500E-1  0.000E+0) f=0.42) +cars.ini CarTaxi
+LOG  : Lua          f:7911 st:45,216,339> [Bench075Switch] B active=254 base=true prior=nil
+LOG  : Lua          f:8491 st:45,226,012> [Bench075Switch] A returned id=255 base=true A=0.55 B=0.8

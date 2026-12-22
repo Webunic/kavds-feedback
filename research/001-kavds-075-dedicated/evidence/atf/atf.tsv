@@ -1,0 +1,11 @@
+marker	dedicated_part_id	dedicated_l	dedicated_fluid_effect	driver_snapshot_part_id	driver_snapshot_l	driver_snapshot_type	driver_snapshot_purity	driver_part_id	driver_container_l	driver_container_type	driver_container_purity	driver_fluid_effect	bridge_power	bridge_clutch	bridge_gearbox	bridge_driveline	driver_full
+auto-installed	523823959	5	1	523823959	5	MSCTransmissionFluid	1	857938839	0	none	0	0	1	1	h	none	false
+hot-drain-result	523823959	5	1	523823959	5	MSCTransmissionFluid	1	857938839	0	none	0	0	1	1	h	none	false
+full-native-before	523823959	5	1	523823959	5	MSCTransmissionFluid	1	857938839	0	none	0	0	1	0	auto	none	true
+cold-full	523823959	5	1	523823959	5	MSCTransmissionFluid	1	523823959	5	MSCTransmissionFluid	1	1	none	none	none	none	false
+cold-drained	523823959	0	0	523823959	0	none	0	523823959	5	MSCTransmissionFluid	1	1	none	none	none	none	false
+cold-refilled	523823959	0	0	523823959	0	none	0	523823959	5	MSCTransmissionFluid	1	1	none	none	none	none	false
+dry-stale-full	523823959	0	0	523823959	0	none	0	523823959	5	MSCTransmissionFluid	1	1	0.97	1	auto	none	true
+reload-empty	523823959	0	0	523823959	0	none	0	523823959	0	none	0	0	none	none	none	none	false
+reload-filled	523823959	5	1	523823959	5	MSCTransmissionFluid	1	523823959	0	none	0	0	none	none	none	none	false
+full-refilled	523823959	5	1	523823959	5	MSCTransmissionFluid	1	523823959	0	none	0	0	1	0	auto	none	true

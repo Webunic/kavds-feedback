@@ -1,0 +1,1 @@
+PASS: Vehicle API Lua state and MSC projection vectors (simulated game state)

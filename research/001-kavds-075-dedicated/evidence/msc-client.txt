@@ -1,0 +1,62 @@
+LOG  : General      f:22 st:44,523,878> [KAVDS] the car is driven by kavds.dll, version 1
+LOG  : Lua          f:251 st:44,600,058> [Bench075MSC] before-enter id=255 init=true running=false plugs=67 coupling=58 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=0.98 clutch=0.79 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:601 st:44,605,952> [Bench075MSC] prepare id=255 init=true running=false plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:761 st:44,608,624> [Bench075MSC] engine_only id=255 init=true running=false plugs=0 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=0 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:918 st:44,611,251> [Bench075MSC] combined_a id=255 init=true running=false plugs=0 coupling=0 fluid=nil mode=manual own=5700 rated=5700 power=0 clutch=nil driveline=0 gearbox=h base=true previous=nil
+LOG  : Lua          f:1085 st:44,614,035> [Bench075MSC] repair_engine_first id=255 init=true running=false plugs=100 coupling=0 fluid=nil mode=manual own=5700 rated=5700 power=1 clutch=nil driveline=0 gearbox=h base=true previous=nil
+LOG  : Lua          f:1242 st:44,616,735> [Bench075MSC] repair_driveline_second id=255 init=true running=false plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:1392 st:44,619,290> [Bench075MSC] driveline_only id=255 init=true running=false plugs=100 coupling=0 fluid=nil mode=manual own=5700 rated=5700 power=1 clutch=nil driveline=0 gearbox=h base=true previous=nil
+LOG  : Lua          f:1538 st:44,621,738> [Bench075MSC] combined_b id=255 init=true running=false plugs=0 coupling=0 fluid=nil mode=manual own=5700 rated=5700 power=0 clutch=nil driveline=0 gearbox=h base=true previous=nil
+LOG  : Lua          f:1686 st:44,624,203> [Bench075MSC] repair_driveline_first id=255 init=true running=false plugs=0 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=0 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:1846 st:44,626,867> [Bench075MSC] repair_engine_second id=255 init=true running=false plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:2003 st:44,629,491> [Bench075MSC] worn_clutch id=255 init=true running=false plugs=100 coupling=35 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=0.99 clutch=0.54 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:2168 st:44,632,239> [Bench075MSC] rated_high id=255 init=true running=false plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=7980 power=1.39 clutch=1.4 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:2326 st:44,634,872> [Bench075MSC] rated_factory id=255 init=true running=false plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:5440 st:44,687,125> [Bench075MSC] stock_a id=255 init=true running=true plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:5440 st:44,687,126> [Bench075MSCLoss] stock_a transmission=1 coupling=1 fluid=0.8887546062469482 component=0 fluids=0.003999999999999999 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:5877 st:44,694,520> [Bench075MSC] cut id=255 init=true running=true plugs=100 coupling=0 fluid=nil mode=manual own=5700 rated=5700 power=1 clutch=nil driveline=0 gearbox=h base=true previous=nil
+LOG  : Lua          f:5877 st:44,694,521> [Bench075MSCLoss] cut transmission=nil coupling=nil fluid=nil component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:6303 st:44,701,621> [Bench075MSC] worn id=255 init=true running=true plugs=100 coupling=35 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=0.54 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:6303 st:44,701,622> [Bench075MSCLoss] worn transmission=1 coupling=0.5394847229720741 fluid=0.8887546062469482 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:6750 st:44,709,071> [Bench075MSC] rated id=255 init=true running=true plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=7980 power=1.4 clutch=1.4 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:6750 st:44,709,072> [Bench075MSCLoss] rated transmission=1 coupling=1 fluid=0.8887546062469482 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:7190 st:44,716,537> [Bench075MSC] stock_b id=255 init=true running=true plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:7190 st:44,716,537> [Bench075MSCLoss] stock_b transmission=1 coupling=1 fluid=0.8887546062469482 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:11182 st:44,783,690> [Bench075MSC] fixed_stock id=255 init=true running=true plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:11182 st:44,783,690> [Bench075MSCLoss] fixed_stock transmission=1 coupling=1 fluid=0.8887546062469482 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:11630 st:44,791,239> [Bench075MSC] fixed_rated id=255 init=true running=true plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=7980 power=1.4 clutch=1.4 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:11630 st:44,791,364> [Bench075MSCLoss] fixed_rated transmission=1 coupling=1 fluid=0.8887546062469482 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:12072 st:44,798,768> [Bench075MSC] fixed_restored id=255 init=true running=true plugs=100 coupling=100 fluid=0.8887546062469482 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:12072 st:44,798,769> [Bench075MSCLoss] fixed_restored transmission=1 coupling=1 fluid=0.8887546062469482 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:12530 st:44,806,594> [Bench075MSC] atf_full id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=automatic own=5700 rated=5700 power=1 clutch=0 driveline=nil gearbox=auto base=true previous=nil
+LOG  : Lua          f:12530 st:44,806,601> [Bench075MSCLoss] atf_full transmission=1 coupling=1 fluid=0 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:12725 st:44,809,875> [Bench075MSC] atf_empty id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=automatic own=5700 rated=5700 power=1 clutch=0 driveline=nil gearbox=auto base=true previous=nil
+LOG  : Lua          f:12725 st:44,809,876> [Bench075MSCLoss] atf_empty transmission=1 coupling=1 fluid=0 component=0 fluids=0 climate=0 transient=0 drivetrain=0.03
+LOG  : Lua          f:12915 st:44,813,151> [Bench075MSC] atf_refill id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=automatic own=5700 rated=5700 power=1 clutch=0 driveline=nil gearbox=auto base=true previous=nil
+LOG  : Lua          f:12915 st:44,813,152> [Bench075MSCLoss] atf_refill transmission=1 coupling=1 fluid=0 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:13093 st:44,816,122> [Bench075MSC] atf_restored_manual id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:13093 st:44,816,122> [Bench075MSCLoss] atf_restored_manual transmission=1 coupling=1 fluid=0 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:17934 st:44,897,208> [Bench075MSC] queue-full id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:17934 st:44,897,209> [Bench075MSCLoss] queue-full transmission=1 coupling=1 fluid=0 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:17934 st:44,897,210> [Bench075ATF] queue-full amount=2 primary=MSCManualTransmissionOil expected=MSCManualTransmissionOil
+LOG  : Lua          f:18138 st:44,900,603> [Bench075MSC] queue-empty id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:18138 st:44,900,613> [Bench075MSCLoss] queue-empty transmission=1 coupling=1 fluid=0 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:18138 st:44,900,722> [Bench075ATF] queue-empty amount=2 primary=MSCManualTransmissionOil expected=MSCManualTransmissionOil
+LOG  : Lua          f:18335 st:44,903,985> [Bench075MSC] queue-refill id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:18335 st:44,903,986> [Bench075MSCLoss] queue-refill transmission=1 coupling=1 fluid=0 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:18335 st:44,903,987> [Bench075ATF] queue-refill amount=2 primary=MSCManualTransmissionOil expected=MSCManualTransmissionOil
+LOG  : Lua          f:18533 st:44,907,393> [Bench075MSC] queue-restore id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=manual own=5700 rated=5700 power=1 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:18533 st:44,907,394> [Bench075MSCLoss] queue-restore transmission=1 coupling=1 fluid=0 component=0 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:18533 st:44,907,395> [Bench075ATF] queue-restore amount=2 primary=MSCManualTransmissionOil expected=MSCManualTransmissionOil
+LOG  : Lua          f:22550 st:44,974,639> [Bench075MSC] thread-full id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=automatic own=5700 rated=5700 power=1 clutch=0 driveline=nil gearbox=auto base=true previous=nil
+LOG  : Lua          f:22550 st:44,974,639> [Bench075MSCLoss] thread-full transmission=1 coupling=1 fluid=0 component=8.221815352738027E-6 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:22550 st:44,974,640> [Bench075ATF] thread-full amount=5 primary=MSCTransmissionFluid expected=MSCTransmissionFluid
+LOG  : Lua          f:22754 st:44,978,034> [Bench075MSC] thread-empty id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=automatic own=5700 rated=5700 power=1 clutch=0 driveline=nil gearbox=auto base=true previous=nil
+LOG  : Lua          f:22754 st:44,978,035> [Bench075MSCLoss] thread-empty transmission=1 coupling=1 fluid=0 component=8.221815352738027E-6 fluids=0 climate=0 transient=0 drivetrain=0.03
+LOG  : Lua          f:22754 st:44,978,036> [Bench075ATF] thread-empty amount=0 primary=nil expected=MSCTransmissionFluid
+LOG  : Lua          f:22947 st:44,981,426> [Bench075MSC] thread-refill id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=automatic own=5700 rated=5700 power=1 clutch=0 driveline=nil gearbox=auto base=true previous=nil
+LOG  : Lua          f:22947 st:44,981,427> [Bench075MSCLoss] thread-refill transmission=1 coupling=1 fluid=0 component=8.221815352738027E-6 fluids=0 climate=0 transient=0 drivetrain=0
+LOG  : Lua          f:22947 st:44,981,428> [Bench075ATF] thread-refill amount=5 primary=MSCTransmissionFluid expected=MSCTransmissionFluid
+LOG  : Lua          f:23151 st:44,984,819> [Bench075MSC] thread-restore id=255 init=true running=true plugs=100 coupling=100 fluid=0 mode=manual own=5700 rated=5700 power=0.97 clutch=1 driveline=nil gearbox=h base=true previous=nil
+LOG  : Lua          f:23151 st:44,984,820> [Bench075MSCLoss] thread-restore transmission=1 coupling=1 fluid=0 component=8.221815352738027E-6 fluids=0 climate=0 transient=0.03 drivetrain=0
+LOG  : Lua          f:23151 st:44,984,821> [Bench075ATF] thread-restore amount=2 primary=MSCManualTransmissionOil expected=MSCManualTransmissionOil

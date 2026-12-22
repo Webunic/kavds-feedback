@@ -1,0 +1,4 @@
+case	samples	rpm_min	rpm_max	ax_cmd_mean	ax_meas_mean
+fixed_rated	6	3419	3927	5.468	2.724
+fixed_restored	26	3408	3993	5.614	2.811
+fixed_stock	29	3418	3800	6.041	1.922

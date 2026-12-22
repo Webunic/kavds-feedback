@@ -1,0 +1,12 @@
+LOG  : Lua          f:485 st:43,537,113> [Regression073] utc_ms=1797888080593 phase=queue action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : General      f:5591 st:43,622,549> [KAVDS] engine switched off with the button
+LOG  : Lua          f:5591 st:43,622,550> [Regression073] utc_ms=1797888166029 phase=queue action=ISShutOffVehicleEngine id=255 running=true rpm=675
+LOG  : Lua          f:5613 st:43,623,106> [Regression073] utc_ms=1797888166586 phase=queue action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:5622 st:43,623,348> [Regression073] utc_ms=1797888166828 phase=queue action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:5635 st:43,623,651> [Regression073] utc_ms=1797888167131 phase=queue action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:5649 st:43,623,987> [Regression073] utc_ms=1797888167467 phase=queue action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:5663 st:43,624,300> [Regression073] utc_ms=1797888167780 phase=queue action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:5828 st:43,627,162> [Regression073] utc_ms=1797888170642 phase=queue action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : General      f:7189 st:43,650,049> [KAVDS] engine STALLED
+LOG  : Lua          f:7189 st:43,650,050> [Regression073] utc_ms=1797888193530 phase=queue action=ISShutOffVehicleEngine id=255 running=true rpm=0
+LOG  : Lua          f:8752 st:43,676,240> [Regression073] utc_ms=1797888219719 phase=queue action=ISStartVehicleEngine id=255 running=false rpm=0

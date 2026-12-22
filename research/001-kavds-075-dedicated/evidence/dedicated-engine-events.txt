@@ -1,0 +1,10 @@
+LOG  : Lua          f:117 st:43,537,289> [Regression073] utc_ms=1797888080765 phase=complete action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:970 st:43,622,587> [Regression073] utc_ms=1797888166063 phase=complete action=ISShutOffVehicleEngine id=255 running=true rpm=675
+LOG  : Lua          f:976 st:43,623,189> [Regression073] utc_ms=1797888166665 phase=complete action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:978 st:43,623,387> [Regression073] utc_ms=1797888166863 phase=complete action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:981 st:43,623,688> [Regression073] utc_ms=1797888167164 phase=complete action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:985 st:43,624,089> [Regression073] utc_ms=1797888167564 phase=complete action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:988 st:43,624,386> [Regression073] utc_ms=1797888167862 phase=complete action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:1016 st:43,627,187> [Regression073] utc_ms=1797888170664 phase=complete action=ISStartVehicleEngine id=255 running=false rpm=0
+LOG  : Lua          f:1245 st:43,650,088> [Regression073] utc_ms=1797888193564 phase=complete action=ISShutOffVehicleEngine id=255 running=true rpm=1463
+LOG  : Lua          f:1507 st:43,676,284> [Regression073] utc_ms=1797888219760 phase=complete action=ISStartVehicleEngine id=255 running=false rpm=0
